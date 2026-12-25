@@ -888,6 +888,15 @@ function openPlayer(id, t, fromHash) {
   }
   pendingSeek = (typeof t === "number") ? t : null;
   if (!player.open) player.showModal();
+  /* iPhone: começa sempre no topo do vídeo e não deixa o foco rolar a página de trás */
+  player.scrollTop = 0;
+  try { $("#pClose").focus({ preventScroll: true }); } catch (e) {}
+  player.scrollTop = 0;
+  if (fromHash) {
+    window.scrollTo(0, 0);
+    requestAnimationFrame(() => { player.scrollTop = 0; window.scrollTo(0, 0); });
+    setTimeout(() => { if (player.open) player.scrollTop = 0; }, 300);
+  }
   if (!fromHash && location.hash !== "#" + id) {
     history.pushState({ player: id }, "", "#" + id);
     pushedHash = true;
@@ -945,21 +954,99 @@ window.addEventListener("popstate", () => { if (!location.hash && player.open) {
 let toastTimer;
 function toast(msg) {
   const t = $("#toast");
+  /* Com o vídeo aberto (janela modal), o aviso precisa ficar dentro dela para aparecer no iPhone */
+  const host = player.open ? player : document.body;
+  if (t.parentNode !== host) host.appendChild(t);
   t.textContent = msg;
   t.classList.add("show");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => t.classList.remove("show"), 2400);
 }
-async function copyText(text, okMsg) {
-  try { await navigator.clipboard.writeText(text); toast(okMsg); return; } catch (e) {}
+
+/* Cópia pelo método antigo, seguro no iPhone/iPad (Safari e navegadores dentro de apps, como o WhatsApp).
+   Precisa ser chamado durante o toque (sem "await" antes). */
+function copyFallback(text) {
+  const x = window.scrollX, y = window.scrollY;
+  const active = document.activeElement;
+  const dlg = document.querySelector("dialog[open]");
+  const dlgTop = dlg ? dlg.scrollTop : 0;
+  /* Dentro de uma janela modal o resto da página fica inerte: o campo precisa ficar dentro dela */
+  const host = dlg || document.body;
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.setAttribute("aria-hidden", "true");
+  ta.setAttribute("tabindex", "-1");
+  ta.contentEditable = "true"; /* iOS: permite selecionar mesmo com readonly (sem abrir o teclado) */
+  const st = ta.style;
+  st.position = "fixed"; st.top = "0"; st.left = "0"; st.width = "2em"; st.height = "2em";
+  st.padding = "0"; st.border = "none"; st.outline = "none"; st.boxShadow = "none";
+  st.background = "transparent"; st.opacity = "0"; st.fontSize = "16px"; st.zIndex = "-1";
+  host.appendChild(ta);
+  let ok = false;
   try {
-    const ta = document.createElement("textarea");
-    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
-    document.body.appendChild(ta); ta.select();
-    const ok = document.execCommand("copy");
-    ta.remove();
-    toast(ok ? okMsg : "Não foi possível copiar");
-  } catch (e) { toast("Não foi possível copiar"); }
+    try { ta.focus({ preventScroll: true }); } catch (e) { ta.focus(); }
+    try { ta.select(); } catch (e) {}
+    try { ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+    try {
+      const range = document.createRange();
+      range.selectNodeContents(ta);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ta.setSelectionRange(0, ta.value.length);
+    } catch (e) {}
+    let selLen = 0;
+    try { selLen = Math.abs((ta.selectionEnd || 0) - (ta.selectionStart || 0)); } catch (e) {}
+    const focused = document.activeElement === ta;
+    ok = document.execCommand("copy") === true;
+    /* Se o campo não recebeu o foco nem a seleção (ex.: bloqueado pela janela modal), nada foi copiado */
+    if (ok && !focused && selLen === 0) ok = false;
+  } catch (e) { ok = false; }
+  ta.remove();
+  try { const sel = window.getSelection(); if (sel && sel.rangeCount && !dlg) sel.removeAllRanges(); } catch (e) {}
+  if (active && active !== document.body && typeof active.focus === "function" && document.contains(active)) {
+    try { active.focus({ preventScroll: true }); } catch (e) {}
+  }
+  if (dlg && dlg.scrollTop !== dlgTop) dlg.scrollTop = dlgTop;
+  if (window.scrollX !== x || window.scrollY !== y) window.scrollTo(x, y);
+  return ok;
+}
+
+/* Último recurso quando o navegador bloqueia a cópia: oferece compartilhar ou mostra o link para copiar à mão */
+function copyLastResort(text) {
+  if (navigator.share) {
+    toast("Não foi possível copiar aqui. Use Compartilhar.");
+    try {
+      const p = navigator.share({ url: text });
+      if (p && p.catch) p.catch(() => showLinkToCopy(text));
+      return;
+    } catch (e) {}
+  }
+  showLinkToCopy(text);
+}
+function showLinkToCopy(text) {
+  try { window.prompt("Copie este link:", text); } catch (e) { toast("Não foi possível copiar"); }
+}
+
+function copyText(text, okMsg) {
+  /* 1) Método antigo, feito na hora do toque (funciona no iPhone) */
+  const syncOk = copyFallback(text);
+  /* 2) Área de transferência moderna, também chamada na hora do toque */
+  let clipPromise = null;
+  if (window.isSecureContext !== false && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    try { clipPromise = navigator.clipboard.writeText(text); } catch (e) { clipPromise = null; }
+  }
+  if (syncOk) {
+    toast(okMsg);
+    if (clipPromise && clipPromise.catch) clipPromise.catch(() => {});
+    return;
+  }
+  if (clipPromise && clipPromise.then) {
+    clipPromise.then(() => toast(okMsg)).catch(() => copyLastResort(text));
+    return;
+  }
+  copyLastResort(text);
 }
 async function shareLink(title, url) {
   if (navigator.share) {
