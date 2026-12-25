@@ -1,0 +1,314 @@
+[
+  {
+    "id": "pregacao-papai",
+    "title": "Pregação Papai",
+    "date": null,
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Mônica"
+    ],
+    "tags": [
+      "congresso",
+      "Gênesis 24",
+      "casamento",
+      "namoro",
+      "casar na mesma fé",
+      "aliança",
+      "igreja",
+      "sermão",
+      "Mônica",
+      "filhos",
+      "testemunho",
+      "muita coisa errada",
+      "conversão",
+      "rabo de palha"
+    ],
+    "desc": "Num congresso da igreja, o Papai prega a partir de Gênesis 24 sobre casar na mesma fé e sobre o casamento como uma aliança para a vida toda. No início, ele apresenta a Mônica e os filhos. Ele também dá seu testemunho: conta que fez “muita coisa errada” antes de se converter e diz “tenho meu rabo de palha” (17:36 e 18:26).",
+    "chapters": [
+      {
+        "t": 85,
+        "label": "Apresenta a Mônica"
+      },
+      {
+        "t": 106,
+        "label": "Apresenta os filhos"
+      },
+      {
+        "t": 486,
+        "label": "Gênesis 24: casar na mesma fé"
+      },
+      {
+        "t": 1056,
+        "label": "Testemunho"
+      }
+    ],
+    "token": "IQDohH_OsEA5RY8wetxS3hW8AaDqOuX4YiVlWt-uVqb-snQ",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDohH_OsEA5RY8wetxS3hW8AaDqOuX4YiVlWt-uVqb-snQ",
+    "size": 143672793,
+    "duration": 3627,
+    "thumb": "thumbs/1.jpg"
+  },
+  {
+    "id": "pregacao-27-05-2007",
+    "title": "Pregação, 27/05/2007",
+    "date": "2007-05-27",
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Moisés"
+    ],
+    "tags": [
+      "Lázaro",
+      "João 11",
+      "ressurreição",
+      "cego de Jericó",
+      "Lucas 18",
+      "oração",
+      "igreja",
+      "sermão",
+      "Moisés"
+    ],
+    "desc": "O Papai prega nos primeiros minutos sobre a ressurreição de Lázaro (João 11) e ora pelo Moisés, que então prega sobre o cego perto de Jericó (Lucas 18).",
+    "note": "A imagem fica preta de 19:58 a 30:27, mas o som continua. O DVD original tem a mesma falha.",
+    "chapters": [
+      {
+        "t": 10,
+        "label": "Papai prega sobre Lázaro (João 11)"
+      },
+      {
+        "t": 455,
+        "label": "Papai ora pelo Moisés"
+      },
+      {
+        "t": 553,
+        "label": "Moisés prega sobre o cego de Jericó (Lucas 18)"
+      }
+    ],
+    "token": "IQDbW9q5vzQzT5TT8yhUB_GNAdj6KlKm7Ba87Iu-lnEaOkk",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDbW9q5vzQzT5TT8yhUB_GNAdj6KlKm7Ba87Iu-lnEaOkk",
+    "size": 254511621,
+    "duration": 2588,
+    "thumb": "thumbs/2.jpg",
+    "durationLabel": "43:07"
+  },
+  {
+    "id": "o-casamento",
+    "title": "O Casamento",
+    "date": null,
+    "category": "Pregações",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "casamento",
+      "família",
+      "namoro",
+      "Gênesis 24",
+      "primeira instituição",
+      "igreja",
+      "sermão"
+    ],
+    "desc": "O Papai fala da família como a primeira instituição criada por Deus e do namoro como o tempo de escolher um cônjuge, e não de converter alguém.",
+    "chapters": [],
+    "token": "IQD9wx-l8kw-Tqrhh3epe4rtAUlmOrpi4ISk6Hudu-fFQuw",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQD9wx-l8kw-Tqrhh3epe4rtAUlmOrpi4ISk6Hudu-fFQuw",
+    "size": 323280705,
+    "duration": 1510,
+    "thumb": "thumbs/3.jpg"
+  },
+  {
+    "id": "mensagem-02-05-2007",
+    "title": "Mensagem, 02/05/2007",
+    "date": "2007-05-02",
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Merabe",
+      "Moisés"
+    ],
+    "tags": [
+      "Merabe canta",
+      "louvor",
+      "Lucas 4",
+      "Jeremias 33",
+      "tentação",
+      "Palavra de Deus",
+      "igreja",
+      "sermão",
+      "Merabe",
+      "Moisés"
+    ],
+    "desc": "A Merabe canta, o Moisés prega sobre Lucas 4 e, a partir de uns 29 minutos, o Papai prega sobre Jeremias 33 e sobre resistir à tentação pela Palavra de Deus.",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Merabe canta"
+      },
+      {
+        "t": 240,
+        "label": "Moisés prega sobre Lucas 4"
+      },
+      {
+        "t": 1745,
+        "label": "Papai prega sobre Jeremias 33"
+      }
+    ],
+    "token": "IQCB5D65dIcOT5TLweOgVcOGAfDv7pBd_Bk7l9672KZbgTY",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCB5D65dIcOT5TLweOgVcOGAfDv7pBd_Bk7l9672KZbgTY",
+    "size": 375641337,
+    "duration": 3552,
+    "thumb": "thumbs/4.jpg"
+  },
+  {
+    "id": "casa-de-recuperacao",
+    "title": "Casa de Recuperação",
+    "date": null,
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Merabe"
+    ],
+    "tags": [
+      "Salmo 100",
+      "força na fraqueza",
+      "2 Coríntios 12",
+      "fé",
+      "Hebreus 11",
+      "culto",
+      "sermão",
+      "Merabe"
+    ],
+    "desc": "O Papai conduz o Salmo 100 e prega sobre a força que se aperfeiçoa na fraqueza (2 Coríntios 12). Depois, a Merabe prega sobre a fé (Hebreus 11).",
+    "chapters": [
+      {
+        "t": 264,
+        "label": "Papai conduz o Salmo 100"
+      },
+      {
+        "t": 706,
+        "label": "Papai prega sobre a força na fraqueza (2 Coríntios 12)"
+      },
+      {
+        "t": 1481,
+        "label": "Merabe prega sobre a fé (Hebreus 11)"
+      }
+    ],
+    "token": "IQDr3ieXxGfKR6BubX3q4w1RAYoK_yP3DwUmyLmeU6ycxD0",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDr3ieXxGfKR6BubX3q4w1RAYoK_yP3DwUmyLmeU6ycxD0",
+    "size": 263268100,
+    "duration": 1860,
+    "thumb": "thumbs/5.jpg"
+  },
+  {
+    "id": "casamento-paulo-monica-1991",
+    "title": "Casamento de Paulo e Mônica, 1991",
+    "date": "1991-01-26",
+    "category": "Família",
+    "people": [
+      "Paulo",
+      "Mônica"
+    ],
+    "tags": [
+      "casamento",
+      "cerimônia",
+      "igreja",
+      "noiva",
+      "votos",
+      "alianças",
+      "1991",
+      "Paulo",
+      "Mônica"
+    ],
+    "desc": "A cerimônia do casamento de Paulo e Mônica na igreja, em 26 de janeiro de 1991.",
+    "chapters": [
+      {
+        "t": 95,
+        "label": "Entrada da noiva"
+      },
+      {
+        "t": 420,
+        "label": "Votos"
+      },
+      {
+        "t": 502,
+        "label": "Alianças"
+      },
+      {
+        "t": 958,
+        "label": "Abraços"
+      }
+    ],
+    "token": "IQCJStnz-jm6QpTnToC-p2-bAQn9-15Yxds8fNtBnhEkhZA",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCJStnz-jm6QpTnToC-p2-bAQn9-15Yxds8fNtBnhEkhZA",
+    "size": 450195680,
+    "duration": 1021,
+    "thumb": "thumbs/6.jpg"
+  },
+  {
+    "id": "video-de-familia-1992",
+    "title": "Vídeo de família, 1992",
+    "date": "1992-08-22",
+    "category": "Família",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "aniversário",
+      "festa",
+      "2 anos",
+      "bolo",
+      "bandeira do Brasil",
+      "parabéns",
+      "em casa",
+      "1992"
+    ],
+    "desc": "Uma festa de aniversário de 2 anos em casa, com bolo nas cores da bandeira do Brasil e o “Parabéns”. Por volta de 14:40, o Papai aparece segurando uma criança pequena.",
+    "chapters": [
+      {
+        "t": 698,
+        "label": "Parabéns"
+      },
+      {
+        "t": 729,
+        "label": "A velinha"
+      },
+      {
+        "t": 880,
+        "label": "Papai com uma criança pequena"
+      }
+    ],
+    "token": "IQD2-pfOTp2DTq5Nqzl9HZaJATPnCiZLzWs10RkHsanf0Ok",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQD2-pfOTp2DTq5Nqzl9HZaJATPnCiZLzWs10RkHsanf0Ok",
+    "size": 456241776,
+    "duration": 1623,
+    "thumb": "thumbs/7.jpg",
+    "durationLabel": "27:03"
+  },
+  {
+    "id": "portugal-2008",
+    "title": "Portugal, 2008",
+    "date": "2008",
+    "category": "Viagens",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "Portugal",
+      "Lisboa",
+      "Praça Marquês de Pombal",
+      "viagem",
+      "família",
+      "reportagem",
+      "La Paz",
+      "2008"
+    ],
+    "desc": "A família na Praça Marquês de Pombal, em Lisboa, numa brincadeira de reportagem de TV em que o “repórter” diz “La Paz” por engano e começa de novo.",
+    "chapters": [],
+    "token": "IQDkAvvRp3klQa22MhlF4lrUARHsQN3FWCg-6NGt_0FUjP4",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDkAvvRp3klQa22MhlF4lrUARHsQN3FWCg-6NGt_0FUjP4",
+    "size": 98621543,
+    "duration": 137,
+    "thumb": "thumbs/8.jpg"
+  }
+]
