@@ -310,5 +310,181 @@
     "size": 98621543,
     "duration": 137,
     "thumb": "thumbs/8.jpg"
+  },
+  {
+    "id": "foto-familia-bichara-2007",
+    "title": "Fotos da Família Bichara, 2007",
+    "date": "2007",
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica"
+    ],
+    "tags": [
+      "fotos",
+      "família",
+      "Rio de Janeiro",
+      "Pão de Açúcar",
+      "barca",
+      "viagem",
+      "Confeitaria Colombo",
+      "piscina",
+      "2007",
+      "2006"
+    ],
+    "desc": "Montagem de fotos e trechos de vídeo da família, com momentos em casa, no sítio, na piscina e uma viagem ao Rio de Janeiro — mirantes do Pão de Açúcar, passeio de barca na Baía de Guanabara (“Passear de barca é legal!”), rampa de voo livre, jantares e a Confeitaria Colombo. O Papai aparece com a Mônica e as crianças em vários momentos.",
+    "note": "Sem áudio (o DVD original não tem trilha sonora).",
+    "chapters": [],
+    "token": "IQCl9USYV1yXTbUslmk1Kf9tAaXt8HbRgeW5AGqgd7ayiko",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCl9USYV1yXTbUslmk1Kf9tAaXt8HbRgeW5AGqgd7ayiko",
+    "size": 76619905,
+    "duration": 1488,
+    "thumb": "thumbs/9.jpg",
+    "durationLabel": "24:48"
+  },
+  {
+    "id": "slides-feitos-por-moises-familia",
+    "title": "Slides feitos por Moisés — Família",
+    "date": null,
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica",
+      "Moisés",
+      "André",
+      "Merabe",
+      "Paulo"
+    ],
+    "tags": [
+      "slides",
+      "homenagem",
+      "Moisés",
+      "família",
+      "intercessores",
+      "louvor",
+      "instrumentos",
+      "obra de Deus"
+    ],
+    "desc": "Homenagem em fotos feita pelo Moisés com legendas para cada pessoa da família — incluindo “Meu papai”, “Um ano especial para família” e um texto final sobre uma família dedicada à obra de Deus, citando os instrumentos de cada filho e encerrando com “Paulo e Mônica são intercessores”.",
+    "note": "As fotos e legendas vão até 1:21; depois a tela fica preta enquanto o louvor continua. O DVD original foi gravado assim.",
+    "chapters": [
+      {
+        "t": 7,
+        "label": "“Meu papai”"
+      },
+      {
+        "t": 12,
+        "label": "Brinde em família"
+      },
+      {
+        "t": 47,
+        "label": "Dedicatória da família"
+      }
+    ],
+    "token": "IQC2poC2IDWHRr1lvEDsH_QsAYw4dSC0E2MofAiAX_e14fw",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQC2poC2IDWHRr1lvEDsH_QsAYw4dSC0E2MofAiAX_e14fw",
+    "size": 8097308,
+    "duration": 294,
+    "thumb": "thumbs/10.jpg",
+    "durationLabel": "4:54"
+  },
+  {
+    "id": "video-vovo-oficializado",
+    "title": "Vídeo do Vovô (Anésio e Maria), 2015",
+    "date": "2015-01-24",
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica",
+      "Anésio",
+      "Maria",
+      "Moisés",
+      "Paulo"
+    ],
+    "tags": [
+      "Vovô Anésio",
+      "Vovó Maria",
+      "sítio",
+      "Nova Tebas",
+      "entrevista",
+      "história da família",
+      "Advocacia Bichara",
+      "conselhos",
+      "2015"
+    ],
+    "desc": "Homenagem produzida por Moisés e Paulo ao avô Anésio Dionísio Pereira e à avó Maria, filmada no sítio em Nova Tebas em 24/01/2015. Abre com a árvore genealógica e fotos dos familiares — incluindo o Papai e a Mônica em 2004 — e segue com a entrevista do vovô sobre sua trajetória, o trabalho na Advocacia Bichara desde 1999, cenas do sítio e seus conselhos sobre trabalho e fé.",
+    "chapters": [
+      {
+        "t": 6,
+        "label": "Árvore da família e fotos"
+      },
+      {
+        "t": 180,
+        "label": "Foto de Paulo e Mônica (2004)"
+      },
+      {
+        "t": 261,
+        "label": "Entrevista com o Vovô Anésio"
+      },
+      {
+        "t": 509,
+        "label": "Sítio de Anésio e Maria"
+      },
+      {
+        "t": 876,
+        "label": "Conselho do Vovô Anésio"
+      }
+    ],
+    "token": "IQBD1K059rxOQ5eaz9qxMMVLAT948aj3usRLlRu6PvyOfjM",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQBD1K059rxOQ5eaz9qxMMVLAT948aj3usRLlRu6PvyOfjM",
+    "size": 346609841,
+    "duration": 954,
+    "thumb": "thumbs/11.jpg",
+    "durationLabel": "15:54"
+  },
+  {
+    "id": "culto-domestico",
+    "title": "Culto Doméstico",
+    "date": null,
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica",
+      "André",
+      "Moisés",
+      "Merabe",
+      "Paulo"
+    ],
+    "tags": [
+      "culto doméstico",
+      "oração",
+      "mesa",
+      "família",
+      "louvor",
+      "escritório",
+      "OAB",
+      "comunhão"
+    ],
+    "desc": "A família reunida ao redor da mesa de jantar em casa, com louvor ao fundo e Bíblias abertas. Primeiro um dos filhos ora com fervor pela casa, pelo escritório e pela família; depois a Mônica intercede por cada filho (incluindo André, Moisés, Paulinho e Merabe) e pelo marido; por fim, o Papai encerra com uma oração serena de gratidão, pedindo paz, saúde, comunhão e proteção para a semana.",
+    "chapters": [
+      {
+        "t": 10,
+        "label": "Oração de um dos filhos"
+      },
+      {
+        "t": 685,
+        "label": "Oração da Mônica"
+      },
+      {
+        "t": 1265,
+        "label": "Oração final do Papai"
+      }
+    ],
+    "token": "IQBW-Av2BbE-TqcEYSES5gvbAVjfNNkqEe5KPAHvydNyoGA",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQBW-Av2BbE-TqcEYSES5gvbAVjfNNkqEe5KPAHvydNyoGA",
+    "size": 160178902,
+    "duration": 1367,
+    "thumb": "thumbs/12.jpg",
+    "durationLabel": "22:47"
   }
 ]
