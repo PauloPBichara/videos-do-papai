@@ -4,7 +4,7 @@ template.html + videos.json + thumbs/.
 
 Uso:  python3 build.py
 """
-import base64, html, json, pathlib, sys
+import base64, html, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 REQUIRED = ["id", "title", "category", "token", "duration", "thumb"]
@@ -37,6 +37,25 @@ def main():
         paras = [p.strip() for p in rp.read_text(encoding="utf-8").split("\n\n") if p.strip()] if rp.exists() else []
         html_p = "\n".join("      <p>" + html.escape(" ".join(p.splitlines())) + "</p>" for p in paras)
         out = out.replace("<!--__RETRATO__-->", html_p, 1)
+
+    # Inventário "Vídeos já verificados" (inventory.json). Só campos de texto simples entram na página.
+    ip = HERE / "inventory.json"
+    if "/*__INVENTORY__*/[]" in out:
+        inv = json.loads(ip.read_text(encoding="utf-8")) if ip.exists() else []
+        allowed = ["name", "folder", "length", "checked", "result", "date"]
+        clean = []
+        for row in inv:
+            extra = set(row) - set(allowed)
+            if extra:
+                sys.exit(f"inventory.json: campos não permitidos {sorted(extra)} em {row.get('name')!r}")
+            for k, v in row.items():
+                if v is not None and not isinstance(v, str):
+                    sys.exit(f"inventory.json: {k} deve ser texto em {row.get('name')!r}")
+                if v and re.search(r"https?://|www[.]|share=|sharepoint|onedrive|:v:/|(^|[^0-9])/|[\\]|01[A-Z0-9]{20,}", v, re.I):
+                    sys.exit(f"inventory.json: {k} parece conter link ou caminho em {row.get('name')!r}")
+            clean.append({k: row.get(k) for k in allowed if row.get(k) not in (None, "")})
+        idata = json.dumps(clean, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        out = out.replace("/*__INVENTORY__*/[]", idata, 1)
     (HERE / "index.html").write_text(out, encoding="utf-8")
     print(f"index.html gerado com {len(videos)} vídeos ({len(out.encode('utf-8'))/1024:.0f} KB)")
 

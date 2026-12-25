@@ -42,3 +42,24 @@ Página da família com os vídeos do Papai: https://paulopbichara.github.io/vid
 4. Publique: `git add -A && git commit -m "Adiciona vídeos" && git push`
 
 Não coloque arquivos de vídeo no repositório.
+
+## Texto "Quem ele é nos vídeos"
+
+Edite `retrato.txt` (um parágrafo por bloco, separados por uma linha em branco) e rode `python3 build.py`.
+
+## Lista "Vídeos já verificados"
+
+Fica em `inventory.json`, separada de `videos.json`. Cada linha tem só texto:
+
+```json
+{"name": "Nome do arquivo", "folder": "Pasta curta", "length": "12:34", "checked": "assistido inteiro", "result": "Papai aparece", "date": "25/12/2026"}
+```
+
+- `checked`: "assistido inteiro", "imagens do vídeo todo" ou "só uma parte".
+- `result`: "Papai aparece", "não aparece" ou "a confirmar".
+- Campos que não se sabe podem ser omitidos ou ficar vazios (`""`); eles aparecem em branco.
+- Linhas com o nome "Nome reservado 1", "Nome reservado 2" etc. aparecem com um pequeno cadeado.
+- A lista é só texto: não coloque links, miniaturas, ids do OneDrive, caminhos completos nem códigos de compartilhamento. O `build.py` recusa esses campos.
+- A lista só é montada quando alguém abre o bloco, e mostra 200 linhas por vez, então continua leve com milhares de linhas.
+
+Depois de editar, rode `python3 build.py` e publique.
