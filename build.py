@@ -4,10 +4,11 @@ template.html + videos.json + thumbs/.
 
 Uso:  python3 build.py
 """
-import base64, html, json, pathlib, re, sys
+import base64, datetime, html, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 REQUIRED = ["id", "title", "category", "token", "duration", "thumb"]
+ISO_DT = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\.\d+)?(Z|[+-]\d{2}:\d{2})$")
 
 def main():
     videos = json.loads((HERE / "videos.json").read_text(encoding="utf-8"))
@@ -19,6 +20,15 @@ def main():
         if v["id"] in ids:
             sys.exit(f"id repetido: {v['id']}")
         ids.add(v["id"])
+        # Datas para a ordenação: "added" (quando entrou na página) e "modified" (modificação do arquivo no OneDrive).
+        for k in ("added", "modified"):
+            val = v.get(k)
+            if not isinstance(val, str) or not ISO_DT.match(val):
+                sys.exit(f"Vídeo {v['id']!r}: campo {k!r} ausente ou fora do formato ISO (ex.: 2026-12-25T15:40:11-03:00)")
+            try:
+                datetime.datetime.fromisoformat(val.replace("Z", "+00:00"))
+            except ValueError:
+                sys.exit(f"Vídeo {v['id']!r}: campo {k!r} não é uma data válida: {val!r}")
         thumb = HERE / v["thumb"]
         if not thumb.exists():
             sys.exit(f"Miniatura não encontrada: {thumb}")

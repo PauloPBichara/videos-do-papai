@@ -38,10 +38,18 @@ Página da família com os vídeos do Papai: https://paulopbichara.github.io/vid
    - `duration`: duração em segundos.
    - `durationLabel`: opcional, só se o tempo mostrado precisar ser diferente do calculado.
    - `thumb`: caminho da miniatura, por exemplo `"thumbs/9.jpg"`.
+   - `added`: **obrigatório**. Data e hora em que o vídeo entrou na página, no formato ISO com fuso, por exemplo `"2026-12-28T10:15:00-03:00"`. Use a data do commit que publicou o vídeo (horário de São Paulo). A página abre ordenada por esta data, com os mais recentes no topo.
+   - `modified`: **obrigatório**. Data e hora da última modificação do arquivo de vídeo no OneDrive (o arquivo que a página reproduz), por exemplo `"2026-12-25T18:18:01Z"`. Para ver: `rclone lsjson --stat "onedrive:<caminho do arquivo>"` (campo `ModTime`).
+   - Não coloque caminhos do OneDrive nem ids de arquivos em `videos.json`.
+   - O `build.py` recusa vídeos sem `added` ou `modified` válidos.
 3. Gere a página: `python3 build.py`
 4. Publique: `git add -A && git commit -m "Adiciona vídeos" && git push`
 
 Não coloque arquivos de vídeo no repositório.
+
+## Ordenação
+
+O menu **Ordenar por** oferece: Data adicionada (padrão, mais recentes primeiro), Nome, Data do vídeo, Modificação do arquivo, Duração, Tamanho do arquivo e Categoria. O botão ao lado inverte a ordem (a seta e o texto mostram a ordem atual). Vídeos sem data do vídeo ficam sempre no fim quando se ordena por data do vídeo. Empates seguem uma ordem fixa: publicação mais recente primeiro e depois o `id`.
 
 ## Texto "Quem ele é nos vídeos"
 

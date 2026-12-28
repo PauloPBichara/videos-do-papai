@@ -101,6 +101,10 @@ a{color:var(--primary)}
 
 .field{display:flex;align-items:center;gap:8px;min-width:0}
 .field label{font-size:.88rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.dir-btn{min-height:44px;padding:6px 12px;font-size:.92rem}
+.dir-btn .dir-arrow{font-size:1.15rem;line-height:1;font-weight:800}
+.sort-note{font-size:.82rem;color:var(--muted);margin-top:4px}
+.sort-note strong{color:var(--text)}
 select{height:44px;min-width:0;max-width:100%;padding:0 34px 0 12px;border-radius:10px;border:1.5px solid var(--border-strong);background-color:var(--surface);color:var(--text);cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7c90' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 10px center}
 .filters{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 auto}
 .filters .field{flex:0 1 auto}
@@ -119,6 +123,7 @@ select{height:44px;min-width:0;max-width:100%;padding:0 34px 0 12px;border-radiu
 .spacer{flex:1 1 auto}
 
 /* ---------- Status / chips ---------- */
+.status .sort-status{color:var(--muted)}
 .status{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 14px;min-height:36px}
 .count{font-weight:700;margin-right:4px}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 6px 4px 12px;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);font-size:.9rem}
@@ -165,7 +170,7 @@ select{height:44px;min-width:0;max-width:100%;padding:0 34px 0 12px;border-radiu
 /* Cards estreitos (muitas colunas): simplificam aos poucos */
 @container (max-width: 300px){
   .body{padding:10px}
-  .desc,.note,.people,.chapters{display:none}
+  .desc,.note,.people,.chapters,.sort-note{display:none}
   .title{font-size:1rem}
 }
 @container (max-width: 210px){
@@ -237,6 +242,8 @@ footer{border-top:1px solid var(--border);padding:22px 20px 32px;color:var(--mut
   .hero-in{flex-wrap:wrap}
   .filters .field{flex:1 1 calc(50% - 6px);flex-wrap:wrap;gap:4px}.filters .field:last-child{flex-basis:100%}
   .filters .field select{flex:1;width:100%}
+  .sort-field{flex:1 1 100%;flex-wrap:wrap}
+  .sort-field select{flex:1 1 160px}
   
   .cols input[type=range]{width:90px}
   .seg .txt-hide-sm{}
@@ -344,15 +351,20 @@ footer{border-top:1px solid var(--border);padding:22px 20px 32px;color:var(--mut
           </button>
           <ul class="suggest" id="suggest" role="listbox" aria-label="Sugestões" hidden></ul>
         </div>
-        <div class="field">
-          <label for="sort">Ordenar</label>
+        <div class="field sort-field">
+          <label for="sort">Ordenar por</label>
           <select id="sort">
-            <option value="newest">Mais recentes</option>
-            <option value="oldest">Mais antigos</option>
-            <option value="title">Título (A–Z)</option>
-            <option value="longest">Maior duração</option>
-            <option value="shortest">Menor duração</option>
+            <option value="added">Data adicionada</option>
+            <option value="title">Nome</option>
+            <option value="date">Data do vídeo</option>
+            <option value="modified">Modificação do arquivo</option>
+            <option value="duration">Duração</option>
+            <option value="size">Tamanho do arquivo</option>
+            <option value="category">Categoria</option>
           </select>
+          <button class="btn dir-btn" type="button" id="sortDir" aria-label="Inverter a ordem">
+            <span class="dir-arrow" id="sortDirArrow" aria-hidden="true">↓</span><span id="sortDirTxt">Mais recentes primeiro</span>
+          </button>
         </div>
       </div>
       <div class="row">
@@ -557,11 +569,25 @@ const state = {
   cat: "",
   person: "",
   period: "",
-  sort: store.get("vdp-sort") || "newest",
+  sort: "added",
+  dir: "desc",
   view: store.get("vdp-view") || "grid",
   cols: parseInt(store.get("vdp-cols") || "", 10) || null
 };
-if (!$("#sort").querySelector('option[value="' + state.sort + '"]')) state.sort = "newest";
+/* Ordem escolhida: guardada no navegador. Valores antigos ("newest", "oldest"...) são convertidos. */
+const SORT_KEYS = ["added", "title", "date", "modified", "duration", "size", "category"];
+const SORT_DEFAULT_DIR = { added: "desc", title: "asc", date: "desc", modified: "desc", duration: "desc", size: "desc", category: "asc" };
+const SORT_LEGACY = { newest: ["date", "desc"], oldest: ["date", "asc"], title: ["title", "asc"], longest: ["duration", "desc"], shortest: ["duration", "asc"] };
+(function () {
+  const saved = store.get("vdp-sort2");
+  if (saved) {
+    const [k, d] = saved.split(":");
+    if (SORT_KEYS.includes(k)) { state.sort = k; state.dir = d === "asc" ? "asc" : "desc"; return; }
+  }
+  const old = store.get("vdp-sort");
+  if (old && SORT_LEGACY[old]) { state.sort = SORT_LEGACY[old][0]; state.dir = SORT_LEGACY[old][1]; }
+})();
+function saveSort() { store.set("vdp-sort2", state.sort + ":" + state.dir); }
 if (state.view !== "list") state.view = "grid";
 if (state.cols && (state.cols < 1 || state.cols > 10)) state.cols = null;
 const colsNow = () => state.cols || defaultCols();
@@ -604,27 +630,64 @@ function matches(v) {
   }
   return true;
 }
+function tsOf(s) { if (!s) return null; const n = Date.parse(s); return isNaN(n) ? null : n; }
+function fmtWhen(s) {
+  const n = tsOf(s);
+  if (n === null) return "";
+  try {
+    return new Date(n).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }).replace(",", " às");
+  } catch (e) { return new Date(n).toISOString().slice(0, 16).replace("T", " "); }
+}
+const SORT_INFO = {
+  added:    { name: "data adicionada", asc: "Mais antigas primeiro", desc: "Mais recentes primeiro" },
+  title:    { name: "nome", asc: "A–Z", desc: "Z–A" },
+  date:     { name: "data do vídeo", asc: "Mais antigos primeiro", desc: "Mais recentes primeiro" },
+  modified: { name: "modificação do arquivo", asc: "Mais antigas primeiro", desc: "Mais recentes primeiro" },
+  duration: { name: "duração", asc: "Menor primeiro", desc: "Maior primeiro" },
+  size:     { name: "tamanho do arquivo", asc: "Menor primeiro", desc: "Maior primeiro" },
+  category: { name: "categoria", asc: "A–Z", desc: "Z–A" }
+};
+function sortDescText() { const i = SORT_INFO[state.sort]; return i.name + ", " + (state.dir === "asc" ? i.asc : i.desc).toLowerCase().replace("a–z", "A–Z").replace("z–a", "Z–A"); }
+
 function sorted(list) {
   const byTitle = (a, b) => a.title.localeCompare(b.title, "pt-BR", { sensitivity: "base" });
+  /* Desempate fixo: publicação mais recente primeiro e depois o id (ordem alfabética). */
+  const tie = (a, b) => ((tsOf(b.added) || 0) - (tsOf(a.added) || 0)) || a.id.localeCompare(b.id, "en");
+  const dir = state.dir === "asc" ? 1 : -1;
   const arr = list.slice();
-  switch (state.sort) {
-    case "oldest":
-    case "newest": {
-      const dir = state.sort === "newest" ? -1 : 1;
-      arr.sort((a, b) => {
-        const ka = dateKey(a), kb = dateKey(b);
-        if (!ka && !kb) return a._i - b._i;
-        if (!ka) return 1; /* sem data sempre no fim */
-        if (!kb) return -1;
-        return dir * ka.localeCompare(kb) || a._i - b._i;
-      });
-      break;
+  /* Compara valores; os que faltam (null) ficam sempre no fim, em qualquer direção. */
+  const cmpMissingLast = (ka, kb, cmp) => {
+    const ma = ka === null || ka === undefined || ka === "", mb = kb === null || kb === undefined || kb === "";
+    if (ma && mb) return 0;
+    if (ma) return 1;
+    if (mb) return -1;
+    return dir * cmp(ka, kb);
+  };
+  const num = (a, b) => a - b;
+  const str = (a, b) => a.localeCompare(b);
+  arr.sort((a, b) => {
+    let c = 0;
+    switch (state.sort) {
+      case "title": c = dir * byTitle(a, b); break;
+      case "date": c = cmpMissingLast(dateKey(a), dateKey(b), str); break;
+      case "modified": c = cmpMissingLast(tsOf(a.modified), tsOf(b.modified), num); break;
+      case "duration": c = cmpMissingLast(a.duration || null, b.duration || null, num); break;
+      case "size": c = cmpMissingLast(a.size || null, b.size || null, num); break;
+      case "category": c = cmpMissingLast(a.category || null, b.category || null, (x, y) => x.localeCompare(y, "pt-BR", { sensitivity: "base" })); if (!c) c = byTitle(a, b); break;
+      case "added":
+      default: c = cmpMissingLast(tsOf(a.added), tsOf(b.added), num); break;
     }
-    case "title": arr.sort(byTitle); break;
-    case "longest": arr.sort((a, b) => b.duration - a.duration); break;
-    case "shortest": arr.sort((a, b) => a.duration - b.duration); break;
-  }
+    return c || tie(a, b);
+  });
   return arr;
+}
+function sortNote(v) {
+  switch (state.sort) {
+    case "added": return v.added ? "Adicionado em <strong>" + esc(fmtWhen(v.added)) + "</strong>" : "Data de adição desconhecida";
+    case "modified": return v.modified ? "Arquivo modificado em <strong>" + esc(fmtWhen(v.modified)) + "</strong>" : "Modificação do arquivo desconhecida";
+    case "size": return v.size ? "Tamanho: <strong>" + esc(fmtSize(v.size)) + "</strong>" : "";
+    default: return "";
+  }
 }
 
 /* ---------- desenhar ---------- */
@@ -647,6 +710,7 @@ function cardHTML(v) {
     '<div class="body">' +
       '<div class="meta"><span class="cat">' + esc(v.category || "") + '</span><span class="date">' + esc(dateLabel(v)) + "</span></div>" +
       '<h2 class="title"><button type="button" data-play="' + esc(v.id) + '">' + esc(v.title) + "</button></h2>" +
+      (sortNote(v) ? '<p class="sort-note">' + sortNote(v) + "</p>" : "") +
       '<p class="desc">' + esc(v.desc || "") + "</p>" +
       (v.note ? '<p class="note"><span aria-hidden="true">ⓘ</span><span><strong>Observação:</strong> ' + esc(v.note) + "</span></p>" : "") +
       ((v.people || []).length ? '<p class="people">Com: ' + esc(v.people.join(", ")) + "</p>" : "") +
@@ -678,7 +742,7 @@ function render() {
   if (state.period) chips.push(["period", (state.period[0] === "d" ? "Década: " : "Ano: ") + periodLabel(state.period)]);
   const total = VIDEOS.length;
   const countTxt = list.length === total ? total + (total === 1 ? " vídeo" : " vídeos") : list.length + " de " + total + " vídeos";
-  st.innerHTML = '<span class="count">' + countTxt + "</span>" + chips.map(([k, t]) =>
+  st.innerHTML = '<span class="count">' + countTxt + '</span><span class="sort-status">Ordenado por ' + esc(sortDescText()) + "</span>" + chips.map(([k, t]) =>
     '<span class="chip">' + esc(t) + '<button type="button" data-unfilter="' + k + '" aria-label="Remover filtro ' + esc(t) + '">✕</button></span>'
   ).join("") + (chips.length ? '<button class="reset" type="button" data-reset>Limpar tudo</button>' : "");
 
@@ -696,6 +760,15 @@ function render() {
   $("#colsMinus").disabled = $("#colsMinus").disabled || state.view === "list";
   $("#colsPlus").disabled = $("#colsPlus").disabled || state.view === "list";
   $("#sort").value = state.sort;
+  {
+    const info = SORT_INFO[state.sort];
+    const txt = state.dir === "asc" ? info.asc : info.desc;
+    $("#sortDirTxt").textContent = txt;
+    $("#sortDirArrow").textContent = state.dir === "asc" ? "↑" : "↓";
+    const other = state.dir === "asc" ? info.desc : info.asc;
+    $("#sortDir").setAttribute("aria-label", "Ordem: " + txt + ". Toque para mudar para: " + other);
+    $("#sortDir").setAttribute("title", "Mudar para: " + other);
+  }
   $("#fCat").value = state.cat;
   $("#fPerson").value = state.person;
   $("#fPeriod").value = state.period;
@@ -725,7 +798,8 @@ $("#clearQ").addEventListener("click", () => { $("#q").value = ""; state.q = "";
 $("#fCat").addEventListener("change", e => { state.cat = e.target.value; render(); });
 $("#fPerson").addEventListener("change", e => { state.person = e.target.value; render(); });
 $("#fPeriod").addEventListener("change", e => { state.period = e.target.value; render(); });
-$("#sort").addEventListener("change", e => { state.sort = e.target.value; store.set("vdp-sort", state.sort); render(); });
+$("#sort").addEventListener("change", e => { state.sort = e.target.value; state.dir = SORT_DEFAULT_DIR[state.sort] || "desc"; saveSort(); render(); });
+$("#sortDir").addEventListener("click", () => { state.dir = state.dir === "asc" ? "desc" : "asc"; saveSort(); render(); });
 $("#viewGrid").addEventListener("click", () => { state.view = "grid"; store.set("vdp-view", "grid"); render(); });
 $("#viewList").addEventListener("click", () => { state.view = "list"; store.set("vdp-view", "list"); render(); });
 function setCols(n) {

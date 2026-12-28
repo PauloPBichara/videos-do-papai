@@ -47,7 +47,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDohH_OsEA5RY8wetxS3hW8AaDqOuX4YiVlWt-uVqb-snQ",
     "size": 143672793,
     "duration": 3627,
-    "thumb": "thumbs/1.jpg"
+    "thumb": "thumbs/1.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2019-09-11T17:31:54Z"
   },
   {
     "id": "pregacao-27-05-2007",
@@ -90,7 +92,9 @@
     "size": 254511621,
     "duration": 2588,
     "thumb": "thumbs/2.jpg",
-    "durationLabel": "43:07"
+    "durationLabel": "43:07",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:30:46Z"
   },
   {
     "id": "o-casamento",
@@ -115,7 +119,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQD9wx-l8kw-Tqrhh3epe4rtAUlmOrpi4ISk6Hudu-fFQuw",
     "size": 323280705,
     "duration": 1510,
-    "thumb": "thumbs/3.jpg"
+    "thumb": "thumbs/3.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:07:13Z"
   },
   {
     "id": "mensagem-02-05-2007",
@@ -158,7 +164,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCB5D65dIcOT5TLweOgVcOGAfDv7pBd_Bk7l9672KZbgTY",
     "size": 375641337,
     "duration": 3552,
-    "thumb": "thumbs/4.jpg"
+    "thumb": "thumbs/4.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:17:29Z"
   },
   {
     "id": "casa-de-recuperacao",
@@ -198,7 +206,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDr3ieXxGfKR6BubX3q4w1RAYoK_yP3DwUmyLmeU6ycxD0",
     "size": 263268100,
     "duration": 1860,
-    "thumb": "thumbs/5.jpg"
+    "thumb": "thumbs/5.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:13:55Z"
   },
   {
     "id": "casamento-paulo-monica-1991",
@@ -243,7 +253,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCJStnz-jm6QpTnToC-p2-bAQn9-15Yxds8fNtBnhEkhZA",
     "size": 450195680,
     "duration": 1021,
-    "thumb": "thumbs/6.jpg"
+    "thumb": "thumbs/6.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:28:26Z"
   },
   {
     "id": "video-de-familia-1992",
@@ -283,7 +295,9 @@
     "size": 456241776,
     "duration": 1623,
     "thumb": "thumbs/7.jpg",
-    "durationLabel": "27:03"
+    "durationLabel": "27:03",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2026-12-25T16:10:32Z"
   },
   {
     "id": "portugal-2008",
@@ -309,7 +323,9 @@
     "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDkAvvRp3klQa22MhlF4lrUARHsQN3FWCg-6NGt_0FUjP4",
     "size": 98621543,
     "duration": 137,
-    "thumb": "thumbs/8.jpg"
+    "thumb": "thumbs/8.jpg",
+    "added": "2026-12-25T14:50:58-03:00",
+    "modified": "2022-08-25T16:59:14Z"
   },
   {
     "id": "foto-familia-bichara-2007",
@@ -340,7 +356,9 @@
     "size": 76619905,
     "duration": 1488,
     "thumb": "thumbs/9.jpg",
-    "durationLabel": "24:48"
+    "durationLabel": "24:48",
+    "added": "2026-12-25T15:40:11-03:00",
+    "modified": "2026-12-25T17:43:15Z"
   },
   {
     "id": "slides-feitos-por-moises-familia",
@@ -386,7 +404,9 @@
     "size": 8097308,
     "duration": 294,
     "thumb": "thumbs/10.jpg",
-    "durationLabel": "4:54"
+    "durationLabel": "4:54",
+    "added": "2026-12-25T15:40:11-03:00",
+    "modified": "2026-12-25T17:42:38Z"
   },
   {
     "id": "video-vovo-oficializado",
@@ -440,7 +460,9 @@
     "size": 346609841,
     "duration": 954,
     "thumb": "thumbs/11.jpg",
-    "durationLabel": "15:54"
+    "durationLabel": "15:54",
+    "added": "2026-12-25T15:40:11-03:00",
+    "modified": "2026-12-25T18:18:01Z"
   },
   {
     "id": "culto-domestico",
@@ -485,6 +507,8 @@
     "size": 160178902,
     "duration": 1367,
     "thumb": "thumbs/12.jpg",
-    "durationLabel": "22:47"
+    "durationLabel": "22:47",
+    "added": "2026-12-25T15:40:11-03:00",
+    "modified": "2026-12-25T17:56:32Z"
   }
 ]
