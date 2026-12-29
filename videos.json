@@ -725,5 +725,41 @@
     "durationLabel": "1:33:29",
     "added": "2026-12-28T22:15:05-03:00",
     "modified": "2026-12-29T01:07:31Z"
+  },
+  {
+    "id": "viagem-europa-trechos",
+    "title": "Viagem Europa — Passeio e viagem de trem",
+    "date": null,
+    "category": "Viagens",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "Europa",
+      "Portugal",
+      "viagem",
+      "família",
+      "sorvete",
+      "trem"
+    ],
+    "desc": "Dois trechos completos do DVD Viagem Europa. No primeiro, a família toma sorvete sentada em uma mesa ao ar livre, e o Papai aparece conversando e sorrindo. No segundo, durante uma viagem de trem, ele sorri e conversa enquanto as crianças também aparecem diante da câmera.",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Sorvete em uma mesa ao ar livre"
+      },
+      {
+        "t": 143,
+        "label": "Viagem de trem"
+      }
+    ],
+    "token": "IQCY16M0076XSblEew7B4aBrARsHQ1Cs7M7G9qHDWH9nlo8",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCY16M0076XSblEew7B4aBrARsHQ1Cs7M7G9qHDWH9nlo8",
+    "size": 70865260,
+    "duration": 269,
+    "thumb": "thumbs/18.jpg",
+    "durationLabel": "4:29",
+    "added": "2026-12-29T04:10:31-03:00",
+    "modified": "2026-12-29T07:08:11Z"
   }
 ]
