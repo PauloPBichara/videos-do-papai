@@ -1,5 +1,154 @@
 [
   {
+    "id": "mensagem-joao-6",
+    "title": "Mensagem sobre João 6 e oração",
+    "date": null,
+    "category": "Pregações",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "João 6",
+      "pão da vida",
+      "Mateus 6",
+      "Salmo 23",
+      "oração",
+      "cura",
+      "igreja",
+      "culto",
+      "crianças"
+    ],
+    "desc": "Culto na igreja em que uma menina canta no início e, depois, um menino lê João 6:25 e fala sobre Jesus, o pão da vida, lembrando também Mateus 6 e o Salmo 23 (\"O Senhor é o meu pastor\"). Ele convida a igreja a orar e ora por quem vai à frente. O Papai aparece sentado no banco ao lado de uma mulher e de uma das crianças, acompanhando o culto, e no fim está junto das pessoas durante a oração.",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Uma menina canta"
+      },
+      {
+        "t": 293,
+        "label": "Leitura de João 6:25"
+      },
+      {
+        "t": 330,
+        "label": "Mensagem sobre Jesus, o pão da vida"
+      },
+      {
+        "t": 1424,
+        "label": "Convite à oração"
+      },
+      {
+        "t": 1730,
+        "label": "Oração por quem vai à frente"
+      }
+    ],
+    "token": "IQALUNevXCoIQbvkFPvhJPr3AVDA3LPQYDxzB2VbOw7MoSw",
+    "size": 166470023,
+    "duration": 2374,
+    "durationLabel": "39:34",
+    "thumb": "thumbs/22.jpg",
+    "added": "2026-12-29T10:10:01-03:00",
+    "modified": "2026-12-29T12:19:52Z",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQALUNevXCoIQbvkFPvhJPr3AVDA3LPQYDxzB2VbOw7MoSw"
+  },
+  {
+    "id": "pregacao-moises-pr-juvenil",
+    "title": "Pregação Moisés — Pr Juvenil",
+    "date": null,
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Moisés"
+    ],
+    "tags": [
+      "Moisés",
+      "Pr Juvenil",
+      "Mateus 5",
+      "sermão do monte",
+      "não julgar",
+      "oração",
+      "cura",
+      "igreja"
+    ],
+    "desc": "O Moisés, ainda menino, lê e explica Mateus 5 (a partir do versículo 21): não se irar contra o irmão, reconciliar-se antes de levar a oferta, falar sim, sim, não, não, e amar o próximo. Perto dos 37 minutos, chama à frente quem precisa de oração e ora por uma pessoa; depois faz a oração final. O Papai aparece sentado à mesa, ao lado do Moisés, acompanhando a pregação.",
+    "chapters": [
+      {
+        "t": 88,
+        "label": "Leitura de Mateus 5"
+      },
+      {
+        "t": 373,
+        "label": "Moisés explica a passagem"
+      },
+      {
+        "t": 2224,
+        "label": "Oração por quem vai à frente"
+      },
+      {
+        "t": 2790,
+        "label": "Oração final"
+      }
+    ],
+    "token": "IQCKTagtBSaEQKYCTeepmUxJARWe8V4FJmglOzzrdRCM7Nk",
+    "size": 173346673,
+    "duration": 3447,
+    "durationLabel": "57:27",
+    "thumb": "thumbs/21.jpg",
+    "added": "2026-12-29T10:10:02-03:00",
+    "modified": "2026-12-29T12:16:57Z",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCKTagtBSaEQKYCTeepmUxJARWe8V4FJmglOzzrdRCM7Nk"
+  },
+  {
+    "id": "viagem-europa-dvd2-camera14",
+    "title": "Viagem Europa — Papai sorrindo com a família",
+    "date": null,
+    "category": "Viagens",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "Europa",
+      "viagem",
+      "família",
+      "crianças"
+    ],
+    "desc": "Clipe da viagem à Europa. No começo, a imagem está escura e mostra um carrinho de bagagem e portas de vidro, enquanto alguém explica como apertar um botão. Depois, o Papai aparece sorrindo junto da família, com paredes espelhadas e uma escada rolante ao fundo, e um dos meninos aparece bem perto da câmera.",
+    "chapters": [],
+    "token": "IQCQ3MogGNxOTZuehXjSa4TgAVdj7OQePF4ahx-88pNxLeU",
+    "size": 11174571,
+    "duration": 46,
+    "durationLabel": "0:46",
+    "thumb": "thumbs/20.jpg",
+    "added": "2026-12-29T10:10:03-03:00",
+    "modified": "2022-11-22T15:14:46Z",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCQ3MogGNxOTZuehXjSa4TgAVdj7OQePF4ahx-88pNxLeU"
+  },
+  {
+    "id": "viagem-europa-dvd1-camera19",
+    "title": "Viagem Europa — Papai lendo o cardápio",
+    "date": null,
+    "category": "Viagens",
+    "people": [
+      "Papai"
+    ],
+    "tags": [
+      "Europa",
+      "viagem",
+      "restaurante",
+      "cardápio",
+      "família"
+    ],
+    "desc": "Clipe curto da viagem à Europa: o Papai, de óculos e camisa polo listrada, segura e lê um cardápio em um restaurante com prateleiras de garrafas ao fundo.",
+    "chapters": [],
+    "token": "IQBKQw2aS1dTT7ojqmSZ8EV3AQPgwYyKxcpOGTg0u4l6ucU",
+    "size": 2021011,
+    "duration": 8,
+    "durationLabel": "0:08",
+    "thumb": "thumbs/19.jpg",
+    "added": "2026-12-29T10:10:04-03:00",
+    "modified": "2022-11-22T14:04:04Z",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQBKQw2aS1dTT7ojqmSZ8EV3AQPgwYyKxcpOGTg0u4l6ucU"
+  },
+  {
     "id": "pregacao-papai",
     "title": "Pregação Papai",
     "date": null,
