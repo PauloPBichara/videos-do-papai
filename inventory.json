@@ -1,5 +1,29 @@
 [
   {
+    "name": "PREGAÇÃO MOISÉS 20.05.07 IPCB",
+    "folder": "CDs antigos",
+    "length": "1:00:09",
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "VALE DA BENÇÃO - pregação Moisés (trechos)",
+    "folder": "CDs antigos",
+    "length": "0:45",
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Dra monica 204",
+    "folder": "Beto Carreiro (1)",
+    "length": "0:08",
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece",
+    "date": "28/12/2026"
+  },
+  {
     "name": "Pregação Papai",
     "folder": "Papai",
     "length": "1:00:27",
@@ -267,9 +291,9 @@
     "name": "VIDEO FAMÍLIA 2007 — DVD título 1, parte 1",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece (publicado em vídeo único)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIDEO ÉPICO - FAMILIA BICHARA (1h30) — DVD título 1, parte 1",
@@ -291,9 +315,9 @@
     "name": "VIDEO FAMÍLIA 2007 — DVD título 1, parte 2",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece (publicado em vídeo único)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIDEO ÉPICO - FAMILIA BICHARA (1h30) — DVD título 1, parte 2",
@@ -315,9 +339,9 @@
     "name": "VIDEO FAMÍLIA 2007 — DVD título 1, parte 3",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece (publicado em vídeo único)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIDEO ÉPICO - FAMILIA BICHARA (1h30) — DVD título 1, parte 3",
@@ -339,9 +363,9 @@
     "name": "VIDEO FAMÍLIA 2007 — DVD título 1, parte 4",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece (publicado em vídeo único)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIDEO ÉPICO - FAMILIA BICHARA (1h30) — DVD título 1, parte 4",
@@ -483,9 +507,9 @@
     "name": "VIAGEM EUROPA — DVD título 4, parte 1",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Verificado por imagem e áudio — aguardando revisão do Paulo",
+    "result": "Papai aparece (retido para revisão)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIAGEM EUROPA — DVD título 5, parte 1",
@@ -499,9 +523,9 @@
     "name": "VIAGEM EUROPA — DVD título 9, parte 1",
     "folder": "CDs antigos",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Verificado por imagem e áudio — aguardando revisão do Paulo",
+    "result": "Papai aparece (retido para revisão)",
+    "date": "28/12/2026"
   },
   {
     "name": "VIAGEM EUROPA — DVD título 13, parte 1",
@@ -595,9 +619,9 @@
     "name": "Diversos da família — Video 02",
     "folder": "Family",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Publicados — imagem e áudio verificados (assistido inteiro)",
+    "result": "Papai aparece",
+    "date": "28/12/2026"
   },
   {
     "name": "Diversos da família — Video 03",
@@ -635,9 +659,9 @@
     "name": "Nome reservado 3",
     "folder": "Family",
     "length": "",
-    "checked": "Verificado por imagem — áudio ainda não verificado",
-    "result": "a confirmar",
-    "date": "25/12/2026"
+    "checked": "Verificado por imagem e áudio — duplicata de vídeo publicado",
+    "result": "Mesma filmagem de Diversos da família — Video 02",
+    "date": "28/12/2026"
   },
   {
     "name": "AGOSTO_2015 (3)",
@@ -678,5 +702,197 @@
     "checked": "Verificado por imagem — áudio ainda não verificado",
     "result": "a confirmar",
     "date": "25/12/2026"
+  },
+  {
+    "name": "DVD_212252_0.mp4",
+    "folder": "Family",
+    "length": "18:36",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "20220317_123808.mp4",
+    "folder": "Diversos da família",
+    "length": "3:30",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "20220317_124907.mp4",
+    "folder": "Diversos da família",
+    "length": "0:07",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Video.Guru_20221224_094808911.mp4",
+    "folder": "Diversos da família",
+    "length": "0:36",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Vídeos. Crianças.mp4",
+    "folder": "Family",
+    "length": "4:11",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Na sala de jantar. Vovó. 14.02.2023, 1930h.mp4",
+    "folder": "Family",
+    "length": "0:33",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "SLIDES FAMILIA BICHARA — DVD título 1, parte 1",
+    "folder": "CDs antigos",
+    "length": "1:03",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "PREGAÇÃO PAULO 02.09.07 Pr Ivo — DVD título 1, parte 1",
+    "folder": "CDs antigos",
+    "length": "0:22",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA 018.avi",
+    "folder": "Familia Bichara 10 (1).09",
+    "length": "1:15",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA 019.avi",
+    "folder": "Familia Bichara 10 (1).09",
+    "length": "1:37",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA 029.avi",
+    "folder": "Familia Bichara 10 (1).09",
+    "length": "0:18",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA 030.avi",
+    "folder": "Familia Bichara 10 (1).09",
+    "length": "1:16",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA 032.avi",
+    "folder": "Familia Bichara 10 (1).09",
+    "length": "0:18",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA EVANGÈGICA 014.avi",
+    "folder": "Fotos Fevereiro (1)",
+    "length": "0:54",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA EVANGÈGICA 015.avi",
+    "folder": "Fotos Fevereiro (1)",
+    "length": "1:13",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "FAMILIA EVANGÈGICA 016.avi",
+    "folder": "Fotos Fevereiro (1)",
+    "length": "2:32",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Nossa familia 012.avi",
+    "folder": "Fotos Fevereiro (1)",
+    "length": "1:07",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Nossa familia 013.avi",
+    "folder": "Fotos Fevereiro (1)",
+    "length": "0:46",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Boa familia 054.avi",
+    "folder": "Petropolis - RJ - Fev 06 (1)",
+    "length": "0:16",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Boa familia 055.avi",
+    "folder": "Petropolis - RJ - Fev 06 (1)",
+    "length": "1:04",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Nome reservado 5",
+    "folder": "Documentos antigos",
+    "length": "0:19",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "102_0361.MOV",
+    "folder": "Campos do Jordão 2008 (1)",
+    "length": "1:20",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "S5300100.AVI",
+    "folder": "Natal e viagem Foz do Iguaçu - 05 (1)",
+    "length": "0:23",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
+  },
+  {
+    "name": "Tour em Iviaporã, 21.06.2022. 07h02min.mp4",
+    "folder": "Family",
+    "length": "3:37",
+    "checked": "Verificado por imagem — áudio ainda não verificado",
+    "result": "Papai não aparece na imagem",
+    "date": "28/12/2026"
   }
 ]

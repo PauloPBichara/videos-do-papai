@@ -510,5 +510,220 @@
     "durationLabel": "22:47",
     "added": "2026-12-25T15:40:11-03:00",
     "modified": "2026-12-25T17:56:32Z"
+  },
+  {
+    "id": "beto-carreiro-papai-e-monica",
+    "title": "Beto Carreiro — Papai e Mônica",
+    "date": null,
+    "category": "Viagens",
+    "people": [
+      "Papai",
+      "Mônica"
+    ],
+    "tags": [
+      "Beto Carreiro",
+      "viagem",
+      "Papai e Mônica",
+      "família"
+    ],
+    "desc": "Registro curto e sem áudio da viagem ao Beto Carreiro, com o Papai e a Mônica sentados lado a lado em cadeiras de madeira ao ar livre, sorrindo para a câmera.",
+    "chapters": [],
+    "token": "IQBrkVpg0_lURp_b3zZoaOg4AYrFU_2aWUTtU2IWWg0BAJ8",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQBrkVpg0_lURp_b3zZoaOg4AYrFU_2aWUTtU2IWWg0BAJ8",
+    "size": 1310615,
+    "duration": 8,
+    "thumb": "thumbs/13.jpg",
+    "durationLabel": "0:08",
+    "added": "2026-12-28T22:15:01-03:00",
+    "modified": "2026-12-29T00:34:03Z"
+  },
+  {
+    "id": "vale-da-bencao-trechos",
+    "title": "Vale da Bênção (trechos no culto)",
+    "date": null,
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica"
+    ],
+    "tags": [
+      "Vale da Bênção",
+      "igreja",
+      "culto",
+      "família"
+    ],
+    "desc": "Dois trechos curtos do DVD do culto no Vale da Bênção em que o Papai aparece sentado na congregação ao lado da Mônica e da família, sorrindo para a câmera e acompanhando a mensagem.",
+    "chapters": [],
+    "token": "IQAX9QL-djbWRInf8CGuNimvAdxsKJLkbDP1cSfK4YQyROw",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQAX9QL-djbWRInf8CGuNimvAdxsKJLkbDP1cSfK4YQyROw",
+    "size": 6136911,
+    "duration": 45,
+    "thumb": "thumbs/14.jpg",
+    "durationLabel": "0:45",
+    "added": "2026-12-28T22:15:02-03:00",
+    "modified": "2026-12-29T00:34:09Z"
+  },
+  {
+    "id": "diversos-da-familia-video-02",
+    "title": "Diversos da Família — Vídeo 02",
+    "date": null,
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica",
+      "Moisés"
+    ],
+    "tags": [
+      "família",
+      "casa",
+      "escritório",
+      "leitura da Bíblia",
+      "Salmos",
+      "Neemias",
+      "crianças",
+      "brincadeiras"
+    ],
+    "desc": "Compilação caseira da família com brincadeiras das crianças em casa, uma visita rápida à Advocacia Bichara — onde o Papai sorri e acena de sua mesa —, as crianças brincando de mágica e de pregar em casa, e um momento tranquilo no quarto em que o Papai, a Mônica e a filha leem juntos a Bíblia (Salmos 31 e 127 e Neemias 3). O registro segue com cenas cotidianas da casa, jogo do Brasil na TV e os bichinhos de estimação.",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Cenas em casa e brincadeiras das crianças"
+      },
+      {
+        "t": 1567,
+        "label": "Visita ao escritório e Papai acenando na mesa"
+      },
+      {
+        "t": 1820,
+        "label": "Brincadeira de mágica e pregação das crianças"
+      },
+      {
+        "t": 2200,
+        "label": "Leitura da Bíblia em família (Salmos e Neemias 3)"
+      },
+      {
+        "t": 2760,
+        "label": "Cotidiano em casa, jogo do Brasil e gatos"
+      }
+    ],
+    "token": "IQCzDGrsMLB_QIR6A9Zf82TtAXGU2SbjTcxij88fMjzbrSk",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQCzDGrsMLB_QIR6A9Zf82TtAXGU2SbjTcxij88fMjzbrSk",
+    "size": 430241266,
+    "duration": 5354,
+    "thumb": "thumbs/16.jpg",
+    "durationLabel": "1:29:14",
+    "added": "2026-12-28T22:15:03-03:00",
+    "modified": "2026-12-29T00:53:09Z"
+  },
+  {
+    "id": "pregacao-moises-20-05-2007-ipcb",
+    "title": "Pregação do Moisés (IPCB), 20/05/2007",
+    "date": "2007-05-20",
+    "category": "Pregações",
+    "people": [
+      "Papai",
+      "Moisés",
+      "Mônica"
+    ],
+    "tags": [
+      "IPCB",
+      "pregação",
+      "Moisés",
+      "igreja",
+      "oração",
+      "teclado",
+      "2007"
+    ],
+    "desc": "Culto na IPCB em 20 de maio de 2007 em que o Moisés, ainda criança, toca teclado e prega na frente da igreja enquanto o Papai permanece o tempo todo logo atrás dele no púlpito, acompanhando atento, de terno, e levantando as mãos em oração ao final. A Mônica aparece no banco da igreja acompanhando a família.",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Abertura e participação no microfone"
+      },
+      {
+        "t": 168,
+        "label": "Moisés é chamado à frente e oração inicial"
+      },
+      {
+        "t": 395,
+        "label": "Moisés ao teclado"
+      },
+      {
+        "t": 630,
+        "label": "Pregação do Moisés com o Papai logo atrás"
+      },
+      {
+        "t": 2700,
+        "label": "Oração final com o Papai de mãos levantadas"
+      }
+    ],
+    "token": "IQD62ZG_wSIDTbhvwYwGxOxpAYCDOAU3Ct8Tw-WMPXDDTcY",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQD62ZG_wSIDTbhvwYwGxOxpAYCDOAU3Ct8Tw-WMPXDDTcY",
+    "size": 414774198,
+    "duration": 3609,
+    "thumb": "thumbs/15.jpg",
+    "durationLabel": "1:00:09",
+    "added": "2026-12-28T22:15:04-03:00",
+    "modified": "2026-12-29T00:42:01Z"
+  },
+  {
+    "id": "video-familia-2007",
+    "title": "Vídeo Família e Pregação, 2007",
+    "date": "2007",
+    "category": "Família",
+    "people": [
+      "Papai",
+      "Mônica",
+      "Paulo",
+      "Moisés"
+    ],
+    "tags": [
+      "família",
+      "pregação",
+      "2 Reis 6",
+      "Eliseu",
+      "machado",
+      "liderança",
+      "igreja",
+      "violão",
+      "casa",
+      "cachorros",
+      "2007"
+    ],
+    "desc": "Gravação de 2007 que reúne cenas da casa e da família com dois momentos na igreja. No primeiro culto, o Papai fala sobre a cura pela palavra de Jesus e chama ao microfone o filho Paulo ainda menino, que prega sobre nascer de novo (1 João 3:7, João 3:3 e 1 Coríntios 3) e agradece ao pai e à mãe. Depois de cenas no quintal e de um louvor ao violão na igreja, o Papai prega sobre 2 Reis 6 — Eliseu, os filhos dos profetas e o machado no Jordão — destacando o caráter do líder que não desanima os seus liderados e vai junto com eles (\"Eu irei\").",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Cenas de casa e do quintal"
+      },
+      {
+        "t": 1070,
+        "label": "Culto na igreja — palavra do Papai"
+      },
+      {
+        "t": 1167,
+        "label": "Papai chama o filho Paulo para pregar"
+      },
+      {
+        "t": 1570,
+        "label": "Mais cenas de casa e dos cachorros"
+      },
+      {
+        "t": 3000,
+        "label": "Louvor ao violão na igreja"
+      },
+      {
+        "t": 3240,
+        "label": "Pregação do Papai sobre 2 Reis 6 (Eliseu e o machado)"
+      }
+    ],
+    "token": "IQDwLN6WQawbT6YSicMUv0IUAdYKTt1Aa4vNaDiWJKbzCNU",
+    "watch": "https://advbichara-my.sharepoint.com/:v:/g/personal/paulo_bichara_advocaciabichara_com_br/IQDwLN6WQawbT6YSicMUv0IUAdYKTt1Aa4vNaDiWJKbzCNU",
+    "size": 1171352960,
+    "duration": 5609,
+    "thumb": "thumbs/17.jpg",
+    "durationLabel": "1:33:29",
+    "added": "2026-12-28T22:15:05-03:00",
+    "modified": "2026-12-29T01:07:31Z"
   }
 ]
